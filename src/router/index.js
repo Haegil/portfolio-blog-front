@@ -4,6 +4,7 @@ import HomePage from "../components/pages/HomePage.vue";
 import LoginPage from "../components/pages/LoginPage.vue";
 import PostList from "../components/widgets/homePage/PostList.vue";
 import Post from "../components/widgets/homePage/Post.vue";
+import PostWritePage from "../components/pages/PostWritePage.vue";
 
 const routes = [
   {
@@ -12,10 +13,12 @@ const routes = [
     children: [
       { path: "", component: PostList },
       { path: "category/:category", component: PostList },
+      { path: "search/:keyword", component: PostList },
       { path: "post/:postId", component: Post },
     ],
   },
   { path: "/login", component: LoginPage },
+  { path: "/write", component: PostWritePage },
 ];
 
 export const router = createRouter({

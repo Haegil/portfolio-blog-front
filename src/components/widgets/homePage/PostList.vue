@@ -20,6 +20,7 @@ export default {
     PostListHeader,
     PostListNav,
   },
+  //
 };
 </script>
 
