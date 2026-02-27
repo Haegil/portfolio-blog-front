@@ -1,5 +1,3 @@
-<!--TODO: 블록으로 된 게시물의 컨텐츠 요청 및 렌더링-->
-
 <template>
   <main>
     <PostHeader></PostHeader>

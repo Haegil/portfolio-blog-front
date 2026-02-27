@@ -1,5 +1,3 @@
-<!--TODO: $route.params.category를 이용해 게시물 카테고리 조회 요청-->
-
 <template>
   <main>
     <PostListHeader></PostListHeader>
