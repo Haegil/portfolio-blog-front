@@ -5,6 +5,7 @@ import LoginPage from "../components/pages/LoginPage.vue";
 import PostList from "../components/widgets/homePage/PostList.vue";
 import Post from "../components/widgets/homePage/Post.vue";
 import PostWritePage from "../components/pages/PostWritePage.vue";
+import AdminPage from "../components/pages/AdminPage.vue";
 
 const routes = [
   {
@@ -19,6 +20,7 @@ const routes = [
   },
   { path: "/login", component: LoginPage },
   { path: "/write", component: PostWritePage },
+  { path: "/admin", component: AdminPage },
 ];
 
 export const router = createRouter({
